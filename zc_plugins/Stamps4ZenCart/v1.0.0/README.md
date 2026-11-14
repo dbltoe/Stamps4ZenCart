@@ -1,6 +1,6 @@
 # Stamps4ZenCart
 
-Version 1.0.0 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v3 ·
+Version 1.0.0 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 ·
 by My Zen Cart Host (dbltoe)
 
 Stamps4ZenCart lets you buy and print USPS shipping labels from your own Stamps.com account
@@ -201,7 +201,7 @@ Developers).
 
 ## License
 
-Stamps4ZenCart is free software under the GNU General Public License, version 3
-(https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026
+Stamps4ZenCart is free software under the GNU General Public License, version 2
+(https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026
 My Zen Cart Host (dbltoe). Stamps.com is a trademark of its owner; this plugin is an
 independent integration that uses the Stamps.com API.

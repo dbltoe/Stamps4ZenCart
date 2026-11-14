@@ -7,7 +7,7 @@
  * v2.2.0), so this is the one place they're defined.
  *
  * @package  Stamps4ZenCart
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 if (!defined('FILENAME_STAMPS4ZENCART')) {

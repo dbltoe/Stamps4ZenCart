@@ -12,7 +12,7 @@
  *   rel="noopener noreferrer" (zencart/zencart#8031). Each appears once its URL is set.
  *
  * @package  Stamps4ZenCart
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 $s4zForumUrl = 'https://www.zen-cart.com/threads/207488?page=1#post-1347986';
 $s4zGithubUrl = 'https://github.com/dbltoe/Stamps4ZenCart';

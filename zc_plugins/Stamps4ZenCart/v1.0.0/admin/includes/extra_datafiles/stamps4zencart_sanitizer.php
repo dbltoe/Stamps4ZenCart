@@ -9,7 +9,7 @@
  * on every release from v1.5.8 to v3.0.0. Scoped to this page only.
  *
  * @package  Stamps4ZenCart
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 if (!class_exists('AdminRequestSanitizer')) {

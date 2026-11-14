@@ -12,7 +12,7 @@
  * zcObserverS4zOrders); never registered in an auto_loader.
  *
  * @package  Stamps4ZenCart
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 class zcObserverS4zOrders extends base

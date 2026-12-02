@@ -3,3 +3,14 @@
 *.png binary
 *.jpg binary
 *.zip binary
+
+# Never in a release archive: tests, research spikes, internal planning.
+tests             export-ignore
+spikes            export-ignore
+tools             export-ignore
+SCOPE.md          export-ignore
+SPIKES.md         export-ignore
+
+# Drafts for the Plugins Library and the forum: kept in git, never in a release.
+docs/PLUGIN_LIBRARY_LISTING.md export-ignore
+docs/SUPPORT_THREAD.md         export-ignore

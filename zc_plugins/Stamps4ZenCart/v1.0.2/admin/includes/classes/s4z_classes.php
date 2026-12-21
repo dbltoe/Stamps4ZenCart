@@ -488,7 +488,7 @@ if (!function_exists('s4z_setting')) {
             CURLOPT_CONNECTTIMEOUT => 10,
             CURLOPT_SSL_VERIFYPEER => true,
             CURLOPT_SSL_VERIFYHOST => 2,
-            CURLOPT_USERAGENT => 'Stamps4ZenCart/1.0.0',
+            CURLOPT_USERAGENT => 'Stamps4ZenCart/1.0.2',
         ];
         if ($body !== null) {
             $options[CURLOPT_POSTFIELDS] = $body;

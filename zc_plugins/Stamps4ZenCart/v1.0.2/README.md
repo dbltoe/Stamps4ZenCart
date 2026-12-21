@@ -1,7 +1,7 @@
 # Stamps4ZenCart
 
-Version 1.0.0 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 ·
-by My Zen Cart Host (dbltoe)
+Version 1.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 ·
+by myZenCartZone.com (dbltoe)
 
 Stamps4ZenCart lets you buy and print USPS shipping labels from your own Stamps.com account
 without leaving the Zen Cart admin. Open an order, check the address, get rates, buy the label
@@ -21,7 +21,7 @@ emailed automatically.
 - **USPS pickups** for the next business day, and **SCAN forms** for the day's labels.
 - **Sample label** to check printer alignment, free of charge.
 
-Version 1.0.0 makes labels for addresses in the United States.
+Version 1.0.2 makes labels for addresses in the United States.
 
 ## What You Need
 
@@ -194,14 +194,22 @@ so a reinstall picks them up. Order history comments are part of your orders and
 Questions and problems: the Stamps4ZenCart support thread on the Zen Cart forum,
 https://www.zen-cart.com/threads/207488?page=1#post-1347986
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
-See `CHANGELOG.md`. Version 1.0.0 is the first release, with notifiers for add-ons (see For
-Developers).
+See `CHANGELOG.md`. Version 1.0.2 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the supported versions
+and carries the plugin's Plugins Library ID. Version 1.0.1 moved the license to GPL v2. Version
+1.0.0 was the first release, with notifiers for add-ons (see For Developers).
 
 ## License
 
 Stamps4ZenCart is free software under the GNU General Public License, version 2
 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026
-My Zen Cart Host (dbltoe). Stamps.com is a trademark of its owner; this plugin is an
+myZenCartZone.com (dbltoe). Stamps.com is a trademark of its owner; this plugin is an
 independent integration that uses the Stamps.com API.

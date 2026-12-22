@@ -35,7 +35,7 @@ $s4zLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.2',
+    'pluginVersion' => 'v1.0.3',
     'pluginName' => 'Stamps4ZenCart',
     'pluginDescription' => 'Buy and print USPS labels from your Stamps.com account inside the Zen Cart admin: address check, rates, labels, reprint, void, tracking, USPS pickups and SCAN forms. Tracking numbers go into the order history.' . $s4zLinks,
     'pluginAuthor' => 'myZenCartZone.com (dbltoe)',

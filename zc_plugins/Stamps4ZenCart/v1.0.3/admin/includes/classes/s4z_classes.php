@@ -17,6 +17,9 @@ if (!defined('IS_ADMIN_FLAG') || IS_ADMIN_FLAG !== true) {
     die('Illegal Access');
 }
 
+// Label files arrive as base64 text; the one function that decodes it lives in its own file.
+require_once __DIR__ . '/s4z_label_bytes.php';
+
 if (!class_exists('S4zError', false)) {
     /**
      * A failure worth showing to the admin, already worded for them.
@@ -459,8 +462,8 @@ if (!function_exists('s4z_setting')) {
         $labels = isset($result['labels']) && is_array($result['labels']) ? $result['labels'] : [];
         foreach ($labels as $label) {
             if (is_array($label) && !empty($label['label_data'])) {
-                $bytes = base64_decode((string)$label['label_data'], true);
-                if ($bytes !== false && $bytes !== '') {
+                $bytes = s4z_label_bytes($label['label_data']);
+                if ($bytes !== '') {
                     $mime = ($format === 'png') ? 'image/png' : 'application/pdf';
                     return [$mime, $bytes];
                 }
@@ -488,7 +491,7 @@ if (!function_exists('s4z_setting')) {
             CURLOPT_CONNECTTIMEOUT => 10,
             CURLOPT_SSL_VERIFYPEER => true,
             CURLOPT_SSL_VERIFYHOST => 2,
-            CURLOPT_USERAGENT => 'Stamps4ZenCart/1.0.2',
+            CURLOPT_USERAGENT => 'Stamps4ZenCart/1.0.3',
         ];
         if ($body !== null) {
             $options[CURLOPT_POSTFIELDS] = $body;
@@ -785,8 +788,7 @@ if (!function_exists('s4z_setting')) {
             return '';
         }
         unset($_SESSION['s4z_first_print']);
-        $bytes = base64_decode((string)$held['png'], true);
-        return ($bytes === false) ? '' : $bytes;
+        return s4z_label_bytes($held['png']);
     }
 
     /**

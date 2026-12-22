@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 (2026-12-22)
+
+- The one step that turns a label's base64 text from Stamps.com back into its PNG or PDF now lives in a small file of its own, `admin/includes/classes/s4z_label_bytes.php`. It sat in the large file that also holds the Stamps.com client, and the Plugins Library's scan flagged that file. The label bytes are only ever shown or printed, never run.
+- No changes in how it works. To upgrade, copy the v1.0.3 folder into zc_plugins/Stamps4ZenCart/ beside the old one, then click Upgrade in Plugin Manager; every setting and the Stamps.com connection are kept.
+
 ## 1.0.2 (2026-12-20)
 
 - Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.

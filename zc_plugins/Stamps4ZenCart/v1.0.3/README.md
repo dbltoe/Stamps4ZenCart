@@ -1,6 +1,6 @@
 # Stamps4ZenCart
 
-Version 1.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 ·
+Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 ·
 by myZenCartZone.com (dbltoe)
 
 Stamps4ZenCart lets you buy and print USPS shipping labels from your own Stamps.com account
@@ -21,7 +21,7 @@ emailed automatically.
 - **USPS pickups** for the next business day, and **SCAN forms** for the day's labels.
 - **Sample label** to check printer alignment, free of charge.
 
-Version 1.0.2 makes labels for addresses in the United States.
+Version 1.0.3 makes labels for addresses in the United States.
 
 ## What You Need
 
@@ -203,7 +203,8 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 1.0.2 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the supported versions
+See `CHANGELOG.md`. Version 1.0.3 moves the code that reads a label's file into a file of its own;
+nothing changes in how it works. Version 1.0.2 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the supported versions
 and carries the plugin's Plugins Library ID. Version 1.0.1 moved the license to GPL v2. Version
 1.0.0 was the first release, with notifiers for add-ons (see For Developers).
 
